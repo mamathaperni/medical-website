@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medical Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <img src="./logo.png" id="logo" alt="Logo">
+    <h1>HEALTHY LIFE</h1>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#consultances">Consultances</a>
+      <a href="#healthplan">Health Plan</a>
+      <a href="#resources">Resources</a>
+      <a href="#contact">Contact</a>
+      <a href="#appointment">Appointment</a>
+    </nav>
+  </header>
+
+  <div class="content" id="home">
+    <section class="about">
+      <div class="text">
+        <h2>ABOUT US</h2>
+        <p>Welcome to Healthy Life! We are committed to providing top-tier medical services through experienced doctors and advanced technology.</p>
+      </div>
+      <div class="image">
+        <img src="./doctors.jpeg" alt="Doctor team">
+      </div>
+    </section>
+
+    <section id="consultances">
+      <h2 class="head">OUR SERVICES</h2>
+      <div class="services">
+        <div class="service"><h3>Echocardiograms</h3><p>Heart diagnostics and detailed scan reports.</p></div>
+        <div class="service"><h3>Women's Healthcare</h3><p>Complete care for women of all ages.</p></div>
+        <div class="service"><h3>Dermatology</h3><p>Skin care and cosmetic treatments.</p></div>
+        <div class="service"><h3>Lab Testing</h3><p>All types of medical tests available.</p></div>
+        <div class="service"><h3>CT Scans</h3><p>Advanced scanning for accurate diagnosis.</p></div>
+      </div>
+    </section>
+
+    <section class="doctor-section">
+      <div class="image">
+        <img src="./doctors5.jpeg" alt="Dr Mamatha">
+      </div>
+      <div class="text">
+        <h2>DR. MAMATHA</h2>
+        <p>General Physician with a passion for holistic health. Trusted for accurate diagnosis and care across Hyderabad.</p>
+      </div>
+    </section>
+
+    <section id="appointment" class="form-section">
+      <h2>Book Appointment</h2>
+      <form id="appointmentForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="tel" placeholder="Mobile Number" required />
+        <input type="date" required />
+        <button type="submit">Book Now</button>
+      </form>
+    </section>
+
+    <button onclick="scrollToTop()" id="topBtn">↑ Top</button>
+  </div>
+
+  <footer id="contact">
+    <div class="box3">
+      <h1 class="fun">Doctors</h1>
+      <h3>1. Pranay (Cardiologist)</h3>
+      <h3>2. Manasa Reddy (Dermatologist)</h3>
+      <h3>3. Anvesh Reddy (CT Scan)</h3>
+      <h3>4. Aarvind Swamy (Hair Treatment)</h3>
+
+      <h3 class="address">ADDRESS</h3>
+      <p class="p8">Himayatnagar near Chilkur Balaji, Hyderabad.</p>
+
+      <h4 class="follow">Follow us:<br>
+        <img src="./phone.png" alt="Phone">
+        <img src="./whatsup logo.png" alt="WhatsApp">
+        <img src="./instagram.png" alt="Instagram"><br>
+        Email: healthylife@gmail.com
+      </h4>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
